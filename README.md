@@ -21,7 +21,5 @@ npm run build
 
 ## Before launch
 
-- Add the approved privacy policy and enable its footer link.
 - Replace the generic LinkedIn link with the correct company/profile URL.
-- Have the supplied imprint and liability copy reviewed for the current legal requirements.
-
+- Have the imprint and privacy copy reviewed whenever hosting, tracking, forms, or company details change.
