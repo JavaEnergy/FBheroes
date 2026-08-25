@@ -11,7 +11,11 @@ export function SiteFooter() {
         <nav className="footer-links" aria-label="Rechtliche Links">
           <Link href="/impressum">Impressum</Link>
           <Link href="/datenschutz">Datenschutz</Link>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+          <a
+            href="https://www.linkedin.com/company/fbheroes/"
+            target="_blank"
+            rel="noreferrer"
+          >
             LinkedIn
           </a>
         </nav>
@@ -19,4 +23,3 @@ export function SiteFooter() {
     </footer>
   );
 }
-
