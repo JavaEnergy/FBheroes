@@ -2,7 +2,7 @@ import { SiteFooter } from "./components/site-footer";
 import { SiteHeader } from "./components/site-header";
 
 const services = [
-  "Geschäftsmodell & Wirtschaftlichkeit",
+  "Strategie&Geschäftsmodell",
   "Konzeptentwicklung",
   "F&B im Hotel",
   "Gemeinschaftsverpflegung",
@@ -14,46 +14,54 @@ const services = [
 const competencies = [
   {
     title: "Finance",
-    text: "Finanzplanung, Kalkulation und Prozesse, an denen sich der Betrieb steuern lässt.",
+    text: "Finanzplanung, Kalkulation und Reportings, an denen sich der Betrieb steuern lässt.",
   },
   {
     title: "Interior Design",
-    text: "Raumkonzepte, die zur Marke passen und die Fläche ausnutzen.",
+    text: "Raumkonzepte, abgestimmt auf Marke, Betriebsablauf und Sitzplatzkapazität.",
   },
   {
     title: "Küchenplanung",
-    text: "Wege und Produktionstechnik, ausgelegt auf den Durchsatz, der tatsächlich anfällt.",
+    text: "Wege und Produktionstechnik, ausgelegt auf den kalkulierten Durchsatz.",
   },
   {
     title: "Grafikdesign",
-    text: "Schild, Karte, digitaler Auftritt: überall dieselbe Marke.",
+    text: "CI, Beschilderung, Karte und digitaler Auftritt in einem Erscheinungsbild.",
   },
   {
-    title: "SoMedia & PR",
-    text: "Sichtbarkeit in den Kanälen, in denen Ihre Gäste ohnehin unterwegs sind.",
+    title: "Social Media & PR",
+    text: "Sichtbarkeit für Standort und Marke in den relevanten Kanälen.",
   },
   {
     title: "IT & Software",
-    text: "Kasse, Warenwirtschaft, Schnittstellen und KI-gestützte Abläufe.",
+    text: "Kasse, Warenwirtschaft, Schnittstellen und Reporting.",
   },
   {
     title: "Innenausbau",
-    text: "Ladenbau durch Handwerksbetriebe, die solche Projekte schon gebaut haben.",
+    text: "Ladenbau durch Handwerksbetriebe, die auf Gastronomie spezialisiert sind.",
   },
   {
     title: "Küchenroboter",
-    text: "Automatisierung dort, wo Menge und Wirtschaftlichkeit sie tragen. Und nur dort.",
+    text: "Automatisierung, wo Menge und Wirtschaftlichkeit sie tragen. Ob das der Fall ist, rechnen wir vorher.",
   },
 ];
 
 const evidence = [
   {
     title: "Hotellerie",
-    text: "Wir systematisieren die Gastronomie in Hotels: Abläufe, Kalkulation, Personalmodell und Schulung, über mehrere Standorte hinweg.",
+    text: "F&B über mehrere Häuser hinweg systematisiert: Abläufe, Kalkulation, Personalmodell, Schulung.",
   },
   {
     title: "Über 30 Jahre",
     text: "Aus eigenen Betrieben und der Begleitung hunderter Konzepte in Gastronomie, Hotellerie und Gemeinschaftsverpflegung.",
+  },
+  {
+    title: "Eigene Betriebe",
+    text: "10+ Betriebe selbst geführt, von Highstreet, Hotel bis Travel und Eventlocation. Wir kennen die Zahlen aus der Betreiberrolle.",
+  },
+  {
+    title: "Technik & Automatisierung",
+    text: "4 Projekte mit Systemküche, Hybrid- oder Roboterlinien geplant und in Betrieb genommen.",
   },
 ];
 
@@ -77,13 +85,18 @@ export default function Home() {
 
       <main id="top">
         <section className="hero wrap" aria-labelledby="hero-title">
-          <p className="eyebrow">Gastronomie & Hotellerie</p>
+          <p className="eyebrow">
+            F&B Heroes – Beratung für Gastronomie, Hotellerie und
+            Gemeinschaftsverpflegung
+          </p>
           <h1 id="hero-title">
-            <span className="highlight">Food & Beverage</span>, das sich rechnet.
+            Beratung für wirtschaftliche <span className="highlight">F&B-Konzepte</span>
           </h1>
           <p className="lead">
-            Für Hotels, Gemeinschaftsverpflegung, Betreiber und Immobilieneigentümer.
-            Wir bauen F&B-Betriebe, die auch dann laufen, wenn der Küchenchef wechselt.
+            F&B Heroes entwickelt Geschäftsmodelle, Konzepte und Betriebsstrukturen für
+            Hotelgruppen, Betreiber, Gemeinschaftsverpfleger und Immobilieneigentümer.
+            Wir rechnen den Betrieb durch, bevor die Karte steht, und richten ihn so ein,
+            dass er auch dann läuft, wenn der Küchenchef wechselt.
           </p>
           <div className="hero-actions">
             <a className="button" href="mailto:hallo@fbheroes.com">
@@ -104,24 +117,31 @@ export default function Home() {
             </div>
             <div className="body-copy">
               <p>
-                F&B Heroes ist eine Beratung für Gastronomie, Hotellerie und
-                Gemeinschaftsverpflegung. Vier Fälle kommen immer wieder: ein Betrieb,
-                der sich wirtschaftlich nicht rechnet. Ein Konzept, das noch nicht steht.
-                Eine Fläche, die eine Nutzung braucht. Ein Küchenteam, das neu aufgestellt
-                gehört.
+                F&B Heroes berät Gastronomie, Hotellerie, Gemeinschaftsverpflegung und
+                Projektentwicklung. Vier Aufgaben wiederholen sich: Ein Betrieb rechnet
+                sich nicht. Ein Konzept steht noch nicht. Eine Fläche braucht eine Nutzung.
+                Ein Küchenteam muss neu aufgestellt werden.
               </p>
               <p>
-                Wir fangen mit der Rechnung an, nicht mit der Karte. Die beste Karte hilft
-                nicht, wenn Wareneinsatz, Personalkosten und Miete am Ende nicht
-                zusammengehen. Steht die Rechnung, folgen Konzept, Küche, Personal und
-                Technik. Dahinter stehen über 30 Jahre eigene Betriebe und begleitete
-                Projekte.
+                Wir fangen mit der Rechnung an, nicht mit der Karte. Wareneinsatz,
+                Personalkosten und Miete entscheiden, was ein Konzept überhaupt tragen
+                kann. Steht das Geschäftsmodell, folgen Konzept, Küche, Personal und
+                Technik in dieser Reihenfolge. Dahinter stehen über 30 Jahre eigene
+                Betriebe und begleitete Projekte.
               </p>
               <p>
-                Für Eigentümer, Projektentwickler und Asset Manager lösen wir das
-                Flächenproblem mit einem Konzept: Welche Nutzung trägt diese Fläche, was
-                muss sie können, was bringt sie an Miete und Frequenz, und wer kann sie
-                betreiben. Diese Fragen gehören an den Anfang der Planung, nicht ans Ende.
+                Für Eigentümer, Projektentwickler und Asset Manager beantworten wir die
+                Flächenfrage: Welche Nutzung trägt die Fläche, was muss sie baulich und
+                technisch können, welche Miete und Frequenz sind realistisch, und wer kommt
+                als Betreiber infrage. Diese Fragen gehören in die Planungsphase, denn
+                später lassen sie sich nur noch teuer korrigieren.
+              </p>
+              <p>
+                Standard und Eigenständigkeit schließen sich dabei nicht aus. Je sauberer
+                Kalkulation, Beschaffung, Produktion und Schulung geregelt sind, desto
+                größer wird der Spielraum für das, was einen Betrieb an seinem Standort
+                unterscheidet. Das System hält den Betrieb stabil; die Handschrift entsteht
+                darüber.
               </p>
               <div className="tags" aria-label="Leistungsschwerpunkte">
                 {services.map((service) => (
@@ -136,10 +156,10 @@ export default function Home() {
           <p className="section-number" aria-hidden="true">02</p>
           <h2 id="network-title">Umsetzungskompetenz für jedes System</h2>
           <p className="section-intro">
-            Beraten reicht nicht, irgendwann wird gebaut. Das übernehmen Fachbetriebe,
-            mit denen wir eingespielt sind. Nach der Analyse stellen wir das Team zusammen,
-            das zu den technischen und operativen Anforderungen passt – Systemküche,
-            Hybrid oder Robotic.
+            Nach der Beratung wird gebaut. Das übernehmen Fachbetriebe, mit denen wir seit
+            Jahren zusammenarbeiten. Wir stellen das Team nach den technischen und
+            operativen Anforderungen des Projekts zusammen — Systemküche, Hybrid oder
+            Robotic.
           </p>
           <div className="cards">
             {competencies.map((item, index) => (
@@ -152,12 +172,14 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <p className="curation">Für jede Aufgabe ein eigenes Team – nicht immer dasselbe.</p>
+          <p className="curation">
+            Welche Gewerke gebraucht werden, entscheidet das Projekt.
+          </p>
         </section>
 
         <section className="section wrap" aria-labelledby="evidence-title">
           <p className="section-number" aria-hidden="true">03</p>
-          <h2 id="evidence-title">Woher wir das wissen</h2>
+          <h2 id="evidence-title">Hintergrund</h2>
           <div className="cards evidence-cards">
             {evidence.map((item) => (
               <article className="card evidence-card" key={item.title}>
@@ -171,10 +193,10 @@ export default function Home() {
         <section className="wrap" id="kontakt" aria-labelledby="contact-title">
           <div className="contact-panel">
             <p className="eyebrow contact-eyebrow">Direkter Kontakt</p>
-            <h2 id="contact-title">Schreiben Sie uns, was ansteht.</h2>
+            <h2 id="contact-title">Schreiben Sie uns, worum es geht.</h2>
             <p className="lead">
-              Eine kurze Mail reicht. Wir melden uns und sagen Ihnen, ob wir die Richtigen
-              dafür sind.
+              Eine kurze Beschreibung der Aufgabe reicht. Sie erhalten eine Einschätzung,
+              ob und in welcher Form wir weiterhelfen können.
             </p>
             <a className="button button-mint" href="mailto:hallo@fbheroes.com">
               E-Mail schreiben
@@ -202,4 +224,3 @@ export default function Home() {
     </>
   );
 }
-

@@ -11,9 +11,6 @@ export function SiteHeader() {
           <span className="logo-secondary">Heroes</span>
         </Link>
         <nav className="header-contact" aria-label="Kontakt-Navigation">
-          <a className="header-email" href="mailto:hallo@fbheroes.com">
-            hallo@fbheroes.com
-          </a>
           <Link className="button button-small" href="/#kontakt">
             Kontakt
           </Link>
@@ -22,4 +19,3 @@ export function SiteHeader() {
     </header>
   );
 }
-
