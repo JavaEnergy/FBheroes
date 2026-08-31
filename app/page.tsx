@@ -118,10 +118,14 @@ export default function Home() {
             <div className="body-copy">
               <p>
                 F&B Heroes berät Gastronomie, Hotellerie, Gemeinschaftsverpflegung und
-                Projektentwicklung. Vier Aufgaben wiederholen sich: Ein Betrieb rechnet
-                sich nicht. Ein Konzept steht noch nicht. Eine Fläche braucht eine Nutzung.
-                Ein Küchenteam muss neu aufgestellt werden.
+                Projektentwicklung. Vier Aufgaben wiederholen sich:
               </p>
+              <ul className="task-list">
+                <li>Ein Betrieb rechnet sich nicht.</li>
+                <li>Ein Konzept steht noch nicht.</li>
+                <li>Eine Fläche braucht eine Nutzung.</li>
+                <li>Ein Küchenteam muss neu aufgestellt werden.</li>
+              </ul>
               <p>
                 Wir fangen mit der Rechnung an, nicht mit der Karte. Wareneinsatz,
                 Personalkosten und Miete entscheiden, was ein Konzept überhaupt tragen

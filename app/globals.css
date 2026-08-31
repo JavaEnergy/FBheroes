@@ -235,6 +235,21 @@ h2 {
   font-size: 18px;
 }
 
+.task-list {
+  margin: -2px 0 24px;
+  padding-left: 24px;
+  font-size: 18px;
+}
+
+.task-list li {
+  margin-bottom: 8px;
+  padding-left: 4px;
+}
+
+.task-list li::marker {
+  color: var(--green-soft);
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;
